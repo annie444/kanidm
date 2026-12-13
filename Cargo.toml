@@ -290,7 +290,7 @@ webauthn-rs-core = "0.5.1"
 webauthn-rs-proto = "0.6.2"
 
 whoami = "^2.1.0"
-walkdir = "2"
+walkdir = "3"
 
 x509-cert = "0.3.0"
 
