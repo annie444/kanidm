@@ -188,7 +188,7 @@ image = { version = "0.25.10", default-features = false, features = [
     "jpeg",
     "webp",
 ] }
-itertools = "0.15.0"
+itertools = "0.16.0"
 enum-iterator = "2.3.0"
 kanidmd_web_ui_shared = { path = "./server/web_ui/shared" }
 # REMOVE this
